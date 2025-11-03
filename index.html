@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Example 40/60</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    nav {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      display: flex;
+      flex: 1;
+    }
+
+    aside {
+      width: 40%; /* 40% of page */
+      background: #f0f0f0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #333;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .profile p {
+      text-align: center;
+      color: #555;
+      max-width: 90%;
+    }
+
+    main {
+      width: 60%; /* 60% of page */
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .articles {
+      display: flex;
+      flex-direction: column; /* stack articles in a column */
+      gap: 20px;
+      width: 100%;
+    }
+
+    article {
+      flex: 1;
+      min-height: 200px;
+      background: #e6e6e6;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: left;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#article1">Article 1</a>
+    <a href="#article2">Article 2</a>
+  </nav>
+
+  <div class="container">
+    <aside>
+      <div class="profile" id="profile">
+        <img src="profile.jpg" alt="Profile Photo">
+        <h3>Profile Name</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla at metus in orci
+           condimentum aliquet.</p>
+      </div>
+    </aside>
+
+    <main>
+      <div class="articles">
+        <article id="article1">
+          <h3>Article 1</h3>
+          <p>
+Shining stars across the night,  
+Whispers soft in silver light,  
+Dreams are calling, hearts are free,  
+Sing this song and come with me.  
+
+Chorus of hope, a gentle flame,  
+Every verse repeats your name,  
+Through the silence, echoes true,  
+All my roads will lead to you.  
+          </p>
+        </article>
+        <article id="article2">
+          <h3>Article 2</h3>
+          <p>
+Morning sun begins to rise,  
+Painting fire across the skies,  
+Steps of rhythm, beats that stay,  
+Carry me through night and day.  
+
+Every moment, shadows fade,  
+Promises we once had made,  
+In the music I still find,  
+Every lyric intertwined.  
+          </p>
+        </article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
